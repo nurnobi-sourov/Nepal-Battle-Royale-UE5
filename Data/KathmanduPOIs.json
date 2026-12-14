@@ -1,0 +1,55 @@
+{
+  "mapName": "Kathmandu Valley (MVP 4km x 4km)",
+  "cesiumOrigin": {
+    "latitude": 27.7172,
+    "longitude": 85.3240,
+    "heightMeters": 1400.0
+  },
+  "pointsOfInterest": [
+    {
+      "id": "thamel",
+      "name": "Thamel Urban Core",
+      "latitude": 27.7154,
+      "longitude": 85.3123,
+      "lootTier": "High",
+      "vehicleSpawns": 4,
+      "combatStyle": "CQB Streets & Rooftops"
+    },
+    {
+      "id": "durbar_square",
+      "name": "Kathmandu Durbar Square",
+      "latitude": 27.7042,
+      "longitude": 85.3075,
+      "lootTier": "High",
+      "vehicleSpawns": 2,
+      "combatStyle": "Historic Plaza & Pagoda Sniping"
+    },
+    {
+      "id": "swayambhunath",
+      "name": "Swayambhunath (Monkey Temple Hill)",
+      "latitude": 27.7149,
+      "longitude": 85.2903,
+      "lootTier": "Medium-High",
+      "vehicleSpawns": 2,
+      "combatStyle": "High-Ground Overlook & Paraglider Launch"
+    },
+    {
+      "id": "tribhuvan_airport",
+      "name": "Tribhuvan International Airport",
+      "latitude": 27.6966,
+      "longitude": 85.3591,
+      "lootTier": "Military",
+      "vehicleSpawns": 6,
+      "combatStyle": "Open Runway, Hangars & Chopper Extraction"
+    },
+    {
+      "id": "boudhanath",
+      "name": "Boudhanath Stupa Plaza",
+      "latitude": 27.7215,
+      "longitude": 85.3620,
+      "lootTier": "High",
+      "vehicleSpawns": 3,
+      "combatStyle": "Circular Final-Ring Arena"
+    }
+  ]
+}
